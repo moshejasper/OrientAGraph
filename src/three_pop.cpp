@@ -57,7 +57,6 @@ int main(int argc, char *argv[])
 		use_combo_file = true;
 	}
 	CountData counts(infile.c_str(), &p);
-
 	if (use_combo_file) {
 		// Read specific i j k triplets from file
 		std::ifstream in (combofile.c_str());
@@ -99,8 +98,7 @@ int main(int argc, char *argv[])
 				}
 			}
 		}
-
-		return 0;
 	}
+	return 0;
 }
 
